@@ -32,7 +32,7 @@ The pipeline (1) downloads and parses CUAD, (2) explores categories and text sta
 | **Feedforward MLP (TF-IDF)** | Dense layers on TF-IDF features; sparse categorical cross-entropy. |
 | **LSTM** | Embedding → LSTM → Dense; same loss and label set. |
 
-**Reported results (see final report):** Feedforward achieves higher macro F1 (0.9296) than the LSTM (0.9205) on the held-out test set, indicating strong performance from lexical features for this clause taxonomy.
+**Results (from `Notebooks/04_legal_clause_classification.ipynb`):** Feedforward achieves slightly higher macro F1 (0.9165) than the LSTM (0.9157) on the held-out test set, indicating strong performance from lexical features for this clause taxonomy.
 
 ---
 
@@ -105,8 +105,10 @@ Execute in this order (script 0 optional if you run notebook 2 first; notebook 2
 
 | Model | Test accuracy | Macro F1 |
 |-------|----------------|----------|
-| TF-IDF + Feedforward NN | 0.9319 | **0.9296** |
-| LSTM-based classifier   | 0.9217 | 0.9205   |
+| TF-IDF + Feedforward NN | 0.9217 | **0.9165** |
+| LSTM-based classifier   | 0.9199 | 0.9157   |
+
+These scores come from the saved output of `Notebooks/04_legal_clause_classification.ipynb`. The final report and PROJECT_DOCUMENTATION.md list slightly different ones.
 
 The feedforward model slightly outperforms the LSTM on this setup. For methodology, interpretation, and discussion, see **Group Project-2 Final Report.pdf** and **PROJECT_DOCUMENTATION.md**.
 
